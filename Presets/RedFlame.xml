@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Red Flame">
+  <PARAM id="lfoRate" value="6.6"/>
+  <PARAM id="lfoDepth" value="40.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.04"/>
+  <PARAM id="sustain" value="85.0"/>
+  <PARAM id="release" value="0.4"/>
+  <PARAM id="gain" value="6.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-10.0"/>
+  <PARAM id="reverb" value="22.0"/>
+  <PARAM id="filter" value="14000.0"/>
+  <PARAM id="ensemble" value="30.0"/>
+  <PARAM id="bowNoise" value="55.0"/>
+  <PARAM id="octave" value="35.0"/>
+  <PARAM id="body" value="70.0"/>
+</DRAGON>

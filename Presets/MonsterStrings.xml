@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Monster Strings">
+  <PARAM id="lfoRate" value="3.5"/>
+  <PARAM id="lfoDepth" value="35.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.18"/>
+  <PARAM id="sustain" value="90.0"/>
+  <PARAM id="release" value="1.2"/>
+  <PARAM id="gain" value="9.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-11.0"/>
+  <PARAM id="reverb" value="35.0"/>
+  <PARAM id="filter" value="4000.0"/>
+  <PARAM id="ensemble" value="85.0"/>
+  <PARAM id="bowNoise" value="45.0"/>
+  <PARAM id="octave" value="-100.0"/>
+  <PARAM id="body" value="35.0"/>
+</DRAGON>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Epic Orchestra">
+  <PARAM id="lfoRate" value="5.0"/>
+  <PARAM id="lfoDepth" value="22.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.25"/>
+  <PARAM id="sustain" value="95.0"/>
+  <PARAM id="release" value="1.6"/>
+  <PARAM id="gain" value="4.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-9.0"/>
+  <PARAM id="reverb" value="55.0"/>
+  <PARAM id="filter" value="9500.0"/>
+  <PARAM id="ensemble" value="90.0"/>
+  <PARAM id="bowNoise" value="25.0"/>
+  <PARAM id="octave" value="-80.0"/>
+  <PARAM id="body" value="40.0"/>
+</DRAGON>

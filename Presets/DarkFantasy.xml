@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Dark Fantasy">
+  <PARAM id="lfoRate" value="2.6"/>
+  <PARAM id="lfoDepth" value="42.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="1.1"/>
+  <PARAM id="sustain" value="78.0"/>
+  <PARAM id="release" value="3.0"/>
+  <PARAM id="gain" value="3.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-8.0"/>
+  <PARAM id="reverb" value="68.0"/>
+  <PARAM id="filter" value="1900.0"/>
+  <PARAM id="ensemble" value="70.0"/>
+  <PARAM id="bowNoise" value="30.0"/>
+  <PARAM id="octave" value="-60.0"/>
+  <PARAM id="body" value="45.0"/>
+</DRAGON>

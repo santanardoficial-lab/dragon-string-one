@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Deep Orchestra">
+  <PARAM id="lfoRate" value="4.0"/>
+  <PARAM id="lfoDepth" value="18.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.5"/>
+  <PARAM id="sustain" value="92.0"/>
+  <PARAM id="release" value="2.0"/>
+  <PARAM id="gain" value="2.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-9.0"/>
+  <PARAM id="reverb" value="50.0"/>
+  <PARAM id="filter" value="2600.0"/>
+  <PARAM id="ensemble" value="80.0"/>
+  <PARAM id="bowNoise" value="15.0"/>
+  <PARAM id="octave" value="-100.0"/>
+  <PARAM id="body" value="50.0"/>
+</DRAGON>

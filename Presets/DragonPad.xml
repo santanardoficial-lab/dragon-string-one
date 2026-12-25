@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Dragon Pad">
+  <PARAM id="lfoRate" value="0.6"/>
+  <PARAM id="lfoDepth" value="30.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="1.5"/>
+  <PARAM id="sustain" value="95.0"/>
+  <PARAM id="release" value="3.5"/>
+  <PARAM id="gain" value="-2.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-7.0"/>
+  <PARAM id="reverb" value="70.0"/>
+  <PARAM id="filter" value="3800.0"/>
+  <PARAM id="ensemble" value="100.0"/>
+  <PARAM id="bowNoise" value="0.0"/>
+  <PARAM id="octave" value="-40.0"/>
+  <PARAM id="body" value="15.0"/>
+</DRAGON>

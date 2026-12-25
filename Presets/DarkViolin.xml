@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Dark Violin">
+  <PARAM id="lfoRate" value="4.8"/>
+  <PARAM id="lfoDepth" value="25.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.22"/>
+  <PARAM id="sustain" value="80.0"/>
+  <PARAM id="release" value="0.8"/>
+  <PARAM id="gain" value="1.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-5.0"/>
+  <PARAM id="reverb" value="35.0"/>
+  <PARAM id="filter" value="2200.0"/>
+  <PARAM id="ensemble" value="10.0"/>
+  <PARAM id="bowNoise" value="20.0"/>
+  <PARAM id="octave" value="0.0"/>
+  <PARAM id="body" value="95.0"/>
+</DRAGON>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Cinematic Strings">
+  <PARAM id="lfoRate" value="4.6"/>
+  <PARAM id="lfoDepth" value="20.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.7"/>
+  <PARAM id="sustain" value="90.0"/>
+  <PARAM id="release" value="2.2"/>
+  <PARAM id="gain" value="0.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-7.0"/>
+  <PARAM id="reverb" value="60.0"/>
+  <PARAM id="filter" value="6500.0"/>
+  <PARAM id="ensemble" value="70.0"/>
+  <PARAM id="bowNoise" value="15.0"/>
+  <PARAM id="octave" value="-35.0"/>
+  <PARAM id="body" value="45.0"/>
+</DRAGON>

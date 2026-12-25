@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Crystal Violin">
+  <PARAM id="lfoRate" value="6.0"/>
+  <PARAM id="lfoDepth" value="22.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.08"/>
+  <PARAM id="sustain" value="60.0"/>
+  <PARAM id="release" value="1.4"/>
+  <PARAM id="gain" value="-3.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-5.0"/>
+  <PARAM id="reverb" value="58.0"/>
+  <PARAM id="filter" value="18000.0"/>
+  <PARAM id="ensemble" value="5.0"/>
+  <PARAM id="bowNoise" value="6.0"/>
+  <PARAM id="octave" value="70.0"/>
+  <PARAM id="body" value="55.0"/>
+</DRAGON>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Powerful Bow">
+  <PARAM id="lfoRate" value="5.6"/>
+  <PARAM id="lfoDepth" value="32.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.03"/>
+  <PARAM id="sustain" value="95.0"/>
+  <PARAM id="release" value="0.35"/>
+  <PARAM id="gain" value="8.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-11.0"/>
+  <PARAM id="reverb" value="18.0"/>
+  <PARAM id="filter" value="11000.0"/>
+  <PARAM id="ensemble" value="20.0"/>
+  <PARAM id="bowNoise" value="85.0"/>
+  <PARAM id="octave" value="0.0"/>
+  <PARAM id="body" value="85.0"/>
+</DRAGON>

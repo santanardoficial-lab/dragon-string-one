@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DRAGON preset="Fantasy Strings">
+  <PARAM id="lfoRate" value="5.2"/>
+  <PARAM id="lfoDepth" value="30.0"/>
+  <PARAM id="tune" value="0.0"/>
+  <PARAM id="attack" value="0.35"/>
+  <PARAM id="sustain" value="80.0"/>
+  <PARAM id="release" value="2.0"/>
+  <PARAM id="gain" value="0.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="volume" value="-7.0"/>
+  <PARAM id="reverb" value="65.0"/>
+  <PARAM id="filter" value="10000.0"/>
+  <PARAM id="ensemble" value="60.0"/>
+  <PARAM id="bowNoise" value="12.0"/>
+  <PARAM id="octave" value="45.0"/>
+  <PARAM id="body" value="50.0"/>
+</DRAGON>
